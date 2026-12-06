@@ -7,7 +7,7 @@
 
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="evenimente.css" />
-    <script defer src="../js/sesiunea-20.js"></script>
+    <script defer src="../js/sesiunea-21.js"></script>
   </head>
 
   <body>
@@ -27,7 +27,12 @@
       <h2 id="titlu">Evenimente</h2>
 
       <p id="descriere">Ce se întâmplă în Campus Hub luna aceasta.</p>
-      <input id="cauta" placeholder="Caută eveniment" />
+      <input
+        class="form-input"
+        id="input-cauta"
+        type="text"
+        placeholder="Caută un eveniment"
+      />
 
       <p>Evenimente în listă: <strong id="contor">3</strong></p>
 
@@ -41,6 +46,9 @@
         />
         <button class="btn-submit" id="buton-adauga" type="button">
           Adaugă
+        </button>
+        <button class="btn-submit" id="buton-server" type="button">
+          Încarcă de pe server
         </button>
       </div>
 
@@ -68,6 +76,5 @@
         </div>
       </div>
     </section>
-    <script src="../js/cautare.js"></script>
   </body>
 </html>
